@@ -31,7 +31,7 @@ _OS = platform.system()
 
 
 # ═════════════════════════════════════════════════════════════════════════════
-# === CUSTOMIZE HERE: MAIN COLOR PALETTE (Dark + Light modes) ===    
+# === CUSTOMIZE HERE: MAIN COLOR PALETTE (Dark + Light modes) === 
 # ═════════════════════════════════════════════════════════════════════════════
 
 class C:
