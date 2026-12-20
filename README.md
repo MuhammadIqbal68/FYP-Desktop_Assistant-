@@ -203,8 +203,6 @@ https://huggingface.co/datasets/Nikhil1581/intent-classification-100k
 **Obaid Ur Rehman** |
 **Furqan Haider** |
 
-GitHub: [obaidBangashDev](https://github.com/obaidBangashDev)
-
 ---
 
 *XERO – A Friendly AI Assistant*
