@@ -199,7 +199,11 @@ https://huggingface.co/datasets/Nikhil1581/intent-classification-100k
 
 ## Author
 
-**Your Name**
+**Muhammad Iqbal**
+**Obaid Ur Rehman**
+**Furqan Haider**
+
+GitHub: [obaidBangashDev](https://github.com/obaidBangashDev)
 
 Replace this field with your name or GitHub profile before publishing.
 
