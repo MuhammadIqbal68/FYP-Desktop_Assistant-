@@ -465,7 +465,7 @@ class MainWindow(QMainWindow):
             "SYS: Push-to-Talk " +
             ("ON — hold SPACE to speak" if self._ptt_active else "OFF"))
 
-    # ── CENTER COLUMN ──────────────────────────────────────────────────────
+    # ── CENTER COLUMN  ──────────────────────────────────────────────────────
     def _build_center_column(self) -> QVBoxLayout:
         col = QVBoxLayout()
         col.setSpacing(8)
